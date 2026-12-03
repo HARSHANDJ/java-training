@@ -1,0 +1,24 @@
+import java.util.Scanner;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter time (H:mm): ");
+        String input = sc.nextLine();
+
+        DateTimeFormatter inputFormat =
+            DateTimeFormatter.ofPattern("H:mm");
+
+        LocalTime time = LocalTime.parse(input, inputFormat);
+
+        DateTimeFormatter outputFormat =
+            DateTimeFormatter.ofPattern("HH:mm:ss");
+
+        System.out.println("Formatted Time: " + time.format(outputFormat));
+
+        sc.close();
+    }
+}

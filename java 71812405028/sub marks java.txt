@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter marks in Subject 1: ");
+        int m1 = sc.nextInt();
+
+        System.out.print("Enter marks in Subject 2: ");
+        int m2 = sc.nextInt();
+
+        System.out.print("Enter marks in Subject 3: ");
+        int m3 = sc.nextInt();
+
+        System.out.print("Enter marks in Subject 4: ");
+        int m4 = sc.nextInt();
+
+        System.out.print("Enter marks in Subject 5: ");
+        int m5 = sc.nextInt();
+
+        System.out.println("Marks:");
+        System.out.println(m1);
+        System.out.println(m2);
+        System.out.println(m3);
+        System.out.println(m4);
+        System.out.println(m5);
+
+        sc.close();
+    }
+}
